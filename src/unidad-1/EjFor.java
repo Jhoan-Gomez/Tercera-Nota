@@ -1,4 +1,4 @@
-public class EjFor {
+main public class EjFor {
     int num1 = 3;
     int num2 = 5;
     int num3 = 1;
@@ -15,3 +15,4 @@ public class EjFor {
         numMax = num3;
     }
 }
+
